@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.py[cod]
+frontend/node_modules
+frontend/dist
+docs
+.DS_Store
+start.command
+start.sh
+start.bat
